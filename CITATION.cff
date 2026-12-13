@@ -1,0 +1,47 @@
+cff-version: 1.2.0
+message: >-
+  If you use this code or its results, please cite the paper
+  listed under preferred-citation.
+type: software
+title: "LogExpSketch: code and experiments"
+abstract: >-
+  Reference implementation (C++17 core with Python bindings) and the
+  complete experiment pipeline for the KDD 2027 paper "LogExpSketch:
+  Preserving the Algebra of Data Sketches under Quantization".
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/Shozye/KDD2027-LogExpSketch"
+url: "https://github.com/Shozye/KDD2027-LogExpSketch"
+# date-released: YYYY-MM-DD   # add with the camera-ready release tag
+authors:
+  - family-names: Pelechaty
+    given-names: Mateusz
+    email: mateusz.pelechaty@gmail.com
+  - family-names: Lemiesz
+    given-names: Jakub
+    email: jakub.lemiesz@pwr.edu.pl
+    affiliation: Wrocław University of Science and Technology
+keywords:
+  - data sketches
+  - weighted cardinality estimation
+  - quantization
+  - set operations
+preferred-citation:
+  type: conference-paper
+  title: "LogExpSketch: Preserving the Algebra of Data Sketches under Quantization"
+  authors:
+    - family-names: Pelechaty
+      given-names: Mateusz
+    - family-names: Lemiesz
+      given-names: Jakub
+      affiliation: Wrocław University of Science and Technology
+  year: 2027
+  conference:
+    name: "KDD '27"
+  # Fill in once the proceedings data exist (keep README "How to cite" in sync):
+  # collection-title: "Proceedings of the ... ACM SIGKDD Conference on Knowledge Discovery and Data Mining"
+  # publisher:
+  #   name: ACM
+  # doi: 10.1145/XXXXXXX.XXXXXXX
+  # start: 1
+  # end: 12

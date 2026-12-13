@@ -1,0 +1,36 @@
+[build-system]
+requires = ["scikit-build-core>=0.9", "pybind11"]
+build-backend = "scikit_build_core.build"
+
+[project]
+name = "weighted-cardinality-estimation"
+version = "1.0.0"
+description = "LogExpSketch and baseline sketches for weighted cardinality estimation (C++ core, Python bindings)."
+readme = "README.md"
+license = {text = "MIT"}
+authors = [
+  {name = "Mateusz Pelechaty", email = "mateusz.pelechaty@gmail.com"},
+  {name = "Jakub Lemiesz", email = "jakub.lemiesz@pwr.edu.pl"},
+]
+requires-python = ">=3.12"
+classifiers = [
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: C++",
+  "Topic :: Scientific/Engineering :: Mathematics",
+  "Typing :: Typed",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/Shozye/KDD2027-LogExpSketch"
+Repository = "https://github.com/Shozye/KDD2027-LogExpSketch"
+Issues = "https://github.com/Shozye/KDD2027-LogExpSketch/issues"
+# Paper = "<add DOI / ACM DL link once available>"
+
+[project.optional-dependencies]
+# Everything the experiment and figure scripts need.
+experiments = ["numpy>=1.26,<3", "matplotlib>=3.8,<4"]
+
+[tool.scikit-build]
+cmake.version = ">=3.18"

@@ -1,0 +1,25 @@
+.venv/
+build/
+dist/
+*.egg-info/
+__pycache__/
+*.py[cod]
+*.so
+.DS_Store
+.claude/
+.vscode/
+data/
+*.pdf
+*.png
+*.svg
+*.eps
+*.log
+.pytest_cache/
+.mypy_cache/
+
+# Working notes. Experiment scripts (and make test) write their raw output to
+# results/, which is scratch space; the raw results behind the paper are
+# kept, versioned, in paper_results/.
+plan-*.md
+results/
+figures/out/
